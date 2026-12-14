@@ -1,0 +1,8 @@
+local.properties
+.gradle/
+build/
+app/build/
+*.jks
+release/
+hs_err_pid*.log
+replay_pid*.log
